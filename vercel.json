@@ -27,10 +27,6 @@
   ],
   "crons": [
     {
-      "path": "/api/kumbraDigest",
-      "schedule": "0 21 * * *"
-    },
-    {
       "path": "/api/kumbraLaunch",
       "schedule": "0 9 * * *"
     }
